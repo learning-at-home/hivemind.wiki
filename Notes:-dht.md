@@ -33,7 +33,7 @@ If a beam search coroutine awaits response for more than n seconds (n < timeout)
 
 ### traverse_dht for multiple concurrent queries
 -----------------------------------------------
-```
+```python
 import asyncio
 import heapq
 from typing import Dict, Awaitable, Callable, Any, Optional, Tuple, List, Set, Collection
